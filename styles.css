@@ -6,3 +6,28 @@
 @media(max-width:720px){.topbar{height:56px;padding:0 14px}.page{padding:22px 13px 18px}.page-intro{display:block}.page-intro h1{font-size:29px}.intro-actions{margin-top:17px;justify-content:flex-start}.metric-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.metric-card{padding:12px}.metric-label{font-size:8px}.metric-value{font-size:22px}.metric-foot{align-items:flex-start;flex-direction:column}.metric-chip{font-size:8px}.panel{padding:14px;border-radius:13px}.panel-head{gap:8px}.panel h2{font-size:15px}.panel-tools{gap:6px}.legend-item{font-size:8px}.plot-frame{height:300px}.training-panel{display:block}.field-row{margin-bottom:14px}.network-panel .panel-head{display:block}.segmented{width:max-content;max-width:100%;margin-top:13px}.network-canvas-wrap{height:275px}.network-summary{font-size:7px}.network-legend{gap:8px;flex-wrap:wrap;font-size:8px}.legend-spacer{display:none}.plot-caption{font-size:8px}.secondary-grid,.bottom-grid,.primary-grid,.compare-intro-grid,.guide-grid{gap:10px}.page-footer{display:grid;gap:7px}.local-badge{display:none}.breadcrumbs{font-size:10px}.topbar-actions{gap:4px}.two-fields{gap:10px}.comparison-cards{grid-template-columns:1fr 1fr;gap:8px}.comparison-card{padding:12px}.comparison-card h3{font-size:12px}.comparison-card p{min-height:56px;font-size:9px}.comparison-placeholder{font-size:8px;padding:7px}.compare-intro-grid{grid-template-columns:1fr}.learning-grid{grid-template-columns:1fr}.learning-card>p{min-height:0}.glossary-grid{grid-template-columns:1fr 1fr;gap:0 15px}.learn-hero{padding:18px}.learn-hero h2{font-size:17px}.learn-hero-mark{width:40px;height:40px}.chart-wrap{height:175px}.concept-panel>p{min-height:0}.section-heading{display:block}.section-heading .muted{display:block;margin-top:8px}.comparison-chart-wrap{height:210px}.data-table{min-width:520px}.guide-actions .btn{flex:1}.help-modal{padding:23px}.page-footer{font-size:8px}}
 @media(max-width:390px){.brand-copy strong{font-size:12px}.comparison-cards{grid-template-columns:1fr}.comparison-card p{min-height:0}.plot-frame{height:260px}.metric-value{font-size:21px}.intro-actions .btn{flex:1}.architecture-input-wrap{gap:4px}.arch-fixed{width:26px}.architecture-input-wrap input{max-width:90px}.glossary-grid{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+.metric-chip.warn{color:var(--amber);border-color:rgba(248,198,120,.26);background:rgba(248,198,120,.08)}
+.metric-chip.bad{color:var(--rose);border-color:rgba(255,143,167,.28);background:rgba(255,143,167,.09)}
+.legend-diamond{display:inline-block;width:7px;height:7px;transform:rotate(45deg);border:1.5px solid #dce6f7;background:rgba(149,242,205,.25)}
+.tool-toggle{display:inline-flex;align-items:center;gap:5px;border:1px solid #2d3a50;background:#101827;color:#a9b8cf;border-radius:8px;padding:6px 10px;font:10px var(--mono);transition:.16s}
+.tool-toggle:hover{color:var(--text);border-color:#455675;background:#192438}
+.tool-toggle.active{color:#071811;background:var(--accent);border-color:var(--accent-strong);font-weight:700}
+.draw-toolbar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:8px 10px;margin-bottom:10px;border:1px solid rgba(149,242,205,.22);border-radius:10px;background:rgba(16,25,41,.85)}
+.draw-toolbar[hidden]{display:none}
+.draw-toolbar .segmented button{display:inline-flex;align-items:center;gap:5px}
+.draw-hint{font:9px var(--mono);color:#8ca0bd}
+.draw-actions{display:flex;gap:6px;align-items:center}
+.btn-mini{border:1px solid #2e3b52;background:#151f31;color:#c3cee0;border-radius:6px;padding:5px 9px;font:9px var(--mono);transition:.15s}
+.btn-mini:hover:not(:disabled){background:#212f47;border-color:#485a7a;color:var(--text)}
+.btn-mini:disabled{opacity:.4;cursor:not-allowed}
+.plot-frame.drawing{cursor:crosshair;border-color:rgba(149,242,205,.45);box-shadow:0 0 0 2px rgba(149,242,205,.09)}
+.seed-input{width:100%;color:#d8e2f1;background:#0e1524;border:1px solid #2b364c;border-radius:8px;height:34px;padding:0 10px;font:10px var(--mono)}
+.chart-legends{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.chart-legend .train-dot{background:var(--accent)}
+.chart-legend .val-dot{background:var(--amber)}
+body.light .tool-toggle{background:#f1f5fa;border-color:#dce4ee;color:#4a5a71}
+body.light .tool-toggle.active{background:#0b8f65;border-color:#087653;color:#fff}
+body.light .draw-toolbar{background:#f2f8f6;border-color:#bfe8d7}
+body.light .btn-mini{background:#fff;border-color:#d4deea;color:#3d4d63}
+body.light .seed-input{background:#f1f5fa;border-color:#dfe6ef;color:#1c2637}
+body.light .legend-diamond{border-color:#33455f}

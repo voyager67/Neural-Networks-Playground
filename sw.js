@@ -1,4 +1,4 @@
-const CACHE_NAME = 'neural-playground-shell-v1';
+const CACHE_NAME = 'neural-playground-shell-v2';
 const CORE_ASSETS = [
   './', './index.html', './styles.css', './app.js', './src/ml-engine.js',
   './manifest.webmanifest', './assets/icon.svg'
