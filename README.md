@@ -181,3 +181,30 @@ Released under the MIT License. See [`LICENSE`](LICENSE).
 ## 🙌 Acknowledgements
 
 Built for learners who want to understand the mechanics behind neural-network training. The screenshot shows the local browser application; all model calculations shown by the running app are computed by the local JavaScript engine.
+
+---
+
+## 🆕 Recent Updates
+
+The following features and improvements were added on top of the original release:
+
+### 1. Stratified Train / Validation Split & Overfitting Detection
+- **Configurable validation split (0%–40%):** Datasets are split deterministically and stratified by class (`splitDataset`) so held-out validation points are never used during gradient updates.
+- **Visual distinction on the decision boundary:** Training examples render as filled circles, while held-out validation examples render as outlined diamonds.
+- **Dual learning curve & live overfitting detector:** The learning curve now plots both **training loss** (solid) and **validation loss** (dashed), alongside validation accuracy, the `Val − Train` generalization gap, and a live status badge (`Generalising`, `Mild val gap`, or `Overfitting risk`).
+- **Validation-aware Experiment Lab:** Side-by-side optimizer comparisons now evaluate models on the held-out validation split and export validation metrics in CSV reports.
+
+### 2. Regularisation (L2 Weight Decay & Inverted Dropout)
+- **L2 weight decay (`0.000`–`0.050`):** Penalises weight magnitudes during backpropagation (strictly excluding biases) to encourage smoother decision boundaries.
+- **Inverted Dropout (`0%`–`50%`):** Stochastically zeroes and rescales hidden-layer activations during training while automatically disabling dropout during evaluation and boundary rendering.
+- **Portable model exports:** `l2` and `dropout` settings are preserved in JSON model export/import and browser session persistence.
+
+### 3. Interactive "Draw Your Own Dataset" Canvas
+- **Draw Mode (`✎ Draw` or `Custom (draw on plot)`):** Click or drag directly on the decision-boundary canvas to place **Class 0** or **Class 1** points (right-click places the opposite class), or switch to **Erase** to remove points.
+- **Quick editing tools:** Includes **Undo** and **Clear** controls, live per-class point counts, and full compatibility with train/validation splitting and regularisation.
+
+### 4. Local Node Server, Tests & GitHub CI Alignment
+- **Node.js / Express dev server (`server.js`):** Serves the web app locally via `npm install && npm run dev` on port `3000`.
+- **Expanded unit test suite (13 passing tests):** Added automated tests for stratified splitting, L2 finite-difference gradient verification (confirming weight decay and bias exclusion), inverted dropout train vs. inference behaviour, and overfitting detection (`npm test`).
+- **GitHub Actions & Pages readiness:** Updated `.github/workflows/quality.yml` to run the JavaScript syntax checks and full Node test suite cleanly, while keeping `.github/workflows/static.yml` ready for free GitHub Pages hosting.
+
